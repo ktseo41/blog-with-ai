@@ -7,7 +7,7 @@ import { defineConfig, fontProviders } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://blog-with-ai.pages.dev',
-	integrations: [mdx(), sitemap({ customPages: ['https://blog-with-ai.pages.dev/blog/opus-5-6-guide/'] })],
+	integrations: [mdx(), sitemap({ customPages: ['https://blog-with-ai.pages.dev/blog/opus-5-6-guide/', 'https://blog-with-ai.pages.dev/blog/claude-code-setup-guide/'] })],
 	redirects: {
 		'/blog': '/',
 		'/about': '/',
