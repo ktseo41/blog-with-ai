@@ -16,6 +16,8 @@ const blog = defineCollection({
 			created_at: z.coerce.date(),
 			// 원본 기준 마지막 수정 시각. created_at과 다를 때만 "수정"으로 표시.
 			updated_at: z.coerce.date().optional(),
+			// 전용 디자인 페이지(public/blog/<id>/index.html)가 있는 글. 목록과 RSS에만 쓰고 페이지는 만들지 않는다.
+			standalone: z.boolean().optional(),
 			heroImage: z.optional(image()),
 		}),
 });
